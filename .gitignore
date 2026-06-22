@@ -1,0 +1,13 @@
+# Object / binary files
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
